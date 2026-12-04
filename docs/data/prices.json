@@ -1,11 +1,11 @@
 {
   "latest": {
     "date": "2026-12-04",
-    "updated_at": "2026-12-04T07:39:34Z",
+    "updated_at": "2026-12-04T20:33:55Z",
     "global": {
-      "brent": 89.43,
-      "wti": 83.72,
-      "dubai": 88.43
+      "brent": 91.39,
+      "wti": 82.95,
+      "dubai": 90.39
     },
     "thai": {
       "diesel_b7": 29.94,
@@ -6207,11 +6207,11 @@
     },
     {
       "date": "2026-12-04",
-      "updated_at": "2026-12-04T07:39:34Z",
+      "updated_at": "2026-12-04T20:33:55Z",
       "global": {
-        "brent": 89.43,
-        "wti": 83.72,
-        "dubai": 88.43
+        "brent": 91.39,
+        "wti": 82.95,
+        "dubai": 90.39
       },
       "thai": {
         "diesel_b7": 29.94,
@@ -6226,6 +6226,6 @@
   "meta": {
     "total_days": 365,
     "first_date": "2025-10-23",
-    "last_updated": "2026-12-04T07:39:34Z"
+    "last_updated": "2026-12-04T20:33:55Z"
   }
 }
